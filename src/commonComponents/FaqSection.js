@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { Plus, X } from 'lucide-react';
-import { anton } from '../../../commonComponents/fonts';
+import { anton } from './fonts';
 
 const FAQS = [
   {

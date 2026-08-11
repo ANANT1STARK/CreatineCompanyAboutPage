@@ -54,7 +54,7 @@ export default function HeroSection() {
 
       {/* Desktop: full-bleed product image on the left, copy overlaid on the right */}
       <div className="relative hidden sm:block">
-        <div className="pointer-events-none absolute inset-y-0 left-0 w-[48%] lg:w-[42%]">
+        <div className="pointer-events-none absolute inset-y-0 left-0 w-[58%]">
           <Image
             src="/images/hero-bg-blogs.png"
             alt="The Creatine Company — Creatine + Taurine tube"
@@ -64,7 +64,7 @@ export default function HeroSection() {
           />
         </div>
         <div className="relative z-10 flex min-h-[620px] items-center justify-end py-16 lg:min-h-[760px]">
-          <div className="max-w-md lg:max-w-lg">
+          <div className="w-[50%] max-w-xl mr-[5%]">
             <HeroCopy />
           </div>
         </div>

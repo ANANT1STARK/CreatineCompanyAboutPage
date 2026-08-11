@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
-import { anton } from '../../../commonComponents/fonts';
+import { anton } from '@/commonComponents/fonts';
 
 
 // Hero text sequence: each slide slides up from below, holds, then slides up and

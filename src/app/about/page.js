@@ -1,7 +1,7 @@
 import { mono } from "@/commonComponents/fonts";
 import HeroSection from './_components/HeroSection';
 import WhyChooseUs from './_components/WhyChooseUs';
-import FaqSection from './_components/FaqSection';
+import FaqSection from '@/commonComponents/FaqSection';
 import Footer from "@/commonComponents/Footer";
 
 export default function AboutPage() {
