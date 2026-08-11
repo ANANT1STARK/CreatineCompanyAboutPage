@@ -2,7 +2,8 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
-import { anton } from './fonts';
+import { anton } from '../../../commonComponents/fonts';
+
 
 // Hero text sequence: each slide slides up from below, holds, then slides up and
 // out again as the next one takes its place. Advance is driven by scroll position
@@ -125,14 +126,12 @@ export default function HeroSection() {
 
           {/* Logo */}
           <div className="absolute left-6 top-6 flex items-center gap-2 text-white sm:left-10 sm:top-8">
-            <svg viewBox="0 0 40 30" className="h-8 w-8" fill="none" stroke="currentColor" strokeWidth="2">
-              <path d="M2 26 12 8l6 10 4-6 16 14" />
-            </svg>
-            <div className="leading-none">
-              <p className={`${anton.className} text-sm tracking-wide`}>THE</p>
-              <p className={`${anton.className} -mt-1 text-sm tracking-wide`}>CREATINE</p>
-              <p className="mt-0.5 text-[8px] tracking-[0.2em]">COMPANY</p>
-            </div>
+           <Image 
+        src="/images/real-logo.png"  
+        alt="Blog Graphic" 
+        width={125} 
+        height={99}     
+      />
           </div>
 
           <div className="absolute bottom-4 left-0 right-0 sm:bottom-8">

@@ -1,5 +1,5 @@
 import { anton } from './fonts';
-import { IconPinterest, IconInstagram, IconX, IconYoutube } from './icons';
+import { IconPinterest, IconInstagram, IconX, IconYoutube } from '../app/about/_components/icons';
 
 export default function Footer() {
   return (

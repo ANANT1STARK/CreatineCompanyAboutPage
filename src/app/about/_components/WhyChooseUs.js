@@ -1,4 +1,4 @@
-import { anton } from './fonts';
+import { anton } from '../../../commonComponents/fonts';
 import { IconPurity, IconSachet, IconFlask } from './icons';
 
 const FEATURES = [
