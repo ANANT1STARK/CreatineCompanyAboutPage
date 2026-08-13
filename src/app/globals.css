@@ -24,3 +24,38 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+.hero-copy-animation {
+  animation: heroTextReveal 2.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  transform: scale(0.72);
+  transform-origin: center center;
+  opacity: 0;
+}
+
+@keyframes heroTextReveal {
+  0% {
+    transform: scale(0.50);
+    opacity: 0;
+  }
+
+  55% {
+    transform: scale(1.04);
+    opacity: 1;
+  }
+
+  75% {
+    transform: scale(0.90);
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-copy-animation {
+    animation: none;
+    transform: none;
+    opacity: 1;
+  }
+}

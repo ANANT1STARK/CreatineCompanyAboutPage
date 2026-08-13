@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import { anton } from '@/commonComponents/fonts';
-
+import NavigationMenu from '@/commonComponents/NavigationMenu';
 
 // Hero text sequence: each slide slides up from below, holds, then slides up and
 // out again as the next one takes its place. Advance is driven by scroll position
@@ -132,6 +132,10 @@ export default function HeroSection() {
         width={125} 
         height={99}     
       />
+
+        <NavigationMenu
+    backgroundImage="/images/hero-bg.jpg"
+  />
           </div>
 
           <div className="absolute bottom-4 left-0 right-0 sm:bottom-8">
